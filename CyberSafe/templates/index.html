@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberSafe helps people recognise common digital fraud and build safer online habits.">
+  <title>CyberSafe | Stay Smart. Stay Secure.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">C</span> Cyber<span>Safe</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="navLinks">
+    <a href="#threats">Fraud awareness</a><a href="#tips">Safety tips</a><a href="#checker">Message checker</a><a href="#quiz">Quiz</a>
+    <a class="nav-cta" href="#report">Report fraud</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> YOUR DIGITAL SAFETY COMPANION</div>
+    <h1>Stay smart.<br><span>Stay secure.</span></h1>
+    <p class="hero-text">The internet should open doors, not expose you to fraud. Learn to spot digital scams, protect your information and make safer choices online.</p>
+    <div class="hero-actions"><a class="button primary" href="#threats">Explore cyber safety <span>→</span></a><a class="text-link" href="#checker">Check a suspicious message ↗</a></div>
+    <div class="hero-note"><span class="shield-small">✓</span> Awareness is your first line of defence.</div>
+  </div>
+  <div class="hero-art" aria-label="Cybersecurity shield illustration">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="glow"></div><div class="shield"><div class="shield-inner">✓</div></div>
+    <div class="float-card card-top"><span class="mini-icon">⌁</span><div><b>Think before you click</b><small>Verify every link</small></div></div>
+    <div class="float-card card-bottom"><span class="mini-icon green">✓</span><div><b>Privacy protected</b><small>Your data matters</small></div></div>
+    <span class="spark spark-a">✦</span><span class="spark spark-b">✧</span>
+  </div>
+</section>
+
+<section class="stats section compact">
+  <div><strong>01</strong><span>Recognise threats</span></div><div><strong>02</strong><span>Protect your data</span></div><div><strong>03</strong><span>Report suspicious activity</span></div>
+</section>
+
+<section class="section" id="threats">
+  <div class="section-heading"><div><div class="eyebrow">KNOW THE RISKS</div><h2>Common digital frauds</h2></div><p>Learn the warning signs before a scam catches you off guard.</p></div>
+  <div class="threat-grid">
+    <article class="threat-card"><div class="icon-box purple">✉</div><h3>Phishing messages</h3><p>Fake emails or texts designed to trick you into sharing passwords or personal details.</p><span class="tag">Check the sender</span></article>
+    <article class="threat-card"><div class="icon-box blue">₹</div><h3>UPI payment scams</h3><p>Fraudsters may send fake payment requests or ask you to scan a QR code to receive money.</p><span class="tag">PIN authorises payment</span></article>
+    <article class="threat-card"><div class="icon-box pink">▣</div><h3>OTP fraud</h3><p>Scammers impersonate trusted services and pressure people to reveal one-time passwords.</p><span class="tag">Never share an OTP</span></article>
+    <article class="threat-card"><div class="icon-box cyan">⌘</div><h3>Fake websites</h3><p>Look-alike websites imitate genuine brands to collect login or payment information.</p><span class="tag">Check the domain</span></article>
+    <article class="threat-card"><div class="icon-box orange">♙</div><h3>Social engineering</h3><p>Someone uses trust, fear or urgency to persuade you to reveal information or send money.</p><span class="tag">Pause and verify</span></article>
+    <article class="threat-card"><div class="icon-box green">▤</div><h3>Job and prize scams</h3><p>Unrealistic rewards or jobs may be used to demand advance fees or personal information.</p><span class="tag">Question offers that seem too good</span></article>
+  </div>
+</section>
+
+<section class="tips-section" id="tips"><div class="section">
+  <div class="section-heading"><div><div class="eyebrow">BUILD SAFE HABITS</div><h2>Small steps. Stronger security.</h2></div><p>Simple habits can make a meaningful difference to your digital safety.</p></div>
+  <div class="tips-grid">
+    <div class="tip"><span>01</span><div><h3>Use strong, unique passwords</h3><p>Use a different password for each important account and enable multi-factor authentication.</p></div></div>
+    <div class="tip"><span>02</span><div><h3>Never share OTPs or PINs</h3><p>Legitimate support staff should not ask you to disclose your OTP, UPI PIN or password.</p></div></div>
+    <div class="tip"><span>03</span><div><h3>Verify before you pay</h3><p>Check the recipient and amount carefully before approving a payment request.</p></div></div>
+    <div class="tip"><span>04</span><div><h3>Keep devices updated</h3><p>Install updates from official sources and use a screen lock on your devices.</p></div></div>
+    <div class="tip"><span>05</span><div><h3>Think before opening links</h3><p>Check the full website address and avoid unexpected attachments or downloads.</p></div></div>
+    <div class="tip"><span>06</span><div><h3>Limit personal information</h3><p>Review privacy settings and avoid posting sensitive personal or financial details.</p></div></div>
+  </div>
+</div></section>
+
+<section class="section checker-section" id="checker">
+  <div class="checker-panel">
+    <div class="checker-copy"><div class="eyebrow">INTERACTIVE SAFETY TOOL</div><h2>Something feel suspicious?</h2><p>Paste the text of a message to look for common warning signs. Your text is checked for this request and is not saved by this tool.</p><div class="privacy-note">🛡 Never paste real passwords, OTPs, account numbers or private information.</div></div>
+    <div class="checker-form"><label for="messageInput">Message or link text</label><textarea id="messageInput" maxlength="3000" placeholder="Example: Your account will be blocked. Click this link immediately to verify..."></textarea><button class="button primary full" id="checkButton">Check warning signs <span>→</span></button><div id="checkResult" class="result" aria-live="polite"></div><small class="disclaimer">This educational checker is not a security scanner and cannot confirm whether a message or link is safe.</small></div>
+  </div>
+</section>
+
+<section class="quiz-section" id="quiz"><div class="section quiz-wrap">
+  <div><div class="eyebrow">TEST YOUR KNOWLEDGE</div><h2>Would you spot the scam?</h2><p>Try this quick quiz and see how strong your cyber safety awareness is.</p><div class="quiz-progress"><span id="progressText">Question 1 of 3</span><div class="progress-track"><div id="progressBar"></div></div></div></div>
+  <div class="quiz-card"><div class="quiz-question" id="quizQuestion"></div><div id="quizOptions" class="quiz-options"></div><div id="quizFeedback" aria-live="polite"></div><button class="button primary full" id="nextQuestion" disabled>Next question →</button></div>
+</div></section>
+
+<section class="section report-section" id="report">
+  <div class="report-card"><div class="report-icon">!</div><div><div class="eyebrow">NEED HELP IN INDIA?</div><h2>Report suspected cyber fraud</h2><p>If you have experienced financial cyber fraud, contact your bank immediately and call the national cybercrime helpline <strong>1930</strong>. You can also report online through the official government portal.</p><div class="report-actions"><a class="button light" href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">Official cybercrime portal ↗</a><a class="report-phone" href="tel:1930">Call 1930</a></div><small>Use official channels. Keep relevant transaction details and evidence safe. Do not share your OTP or PIN with anyone.</small></div></div>
+</section>
+
+<section class="section feedback-section" id="contact">
+  <div class="section-heading"><div><div class="eyebrow">GET IN TOUCH</div><h2>Share your feedback</h2></div><p>Help us make CyberSafe more useful for digital safety awareness.</p></div>
+  <form id="feedbackForm" class="feedback-form"><div class="form-row"><div><label for="name">Name</label><input id="name" maxlength="80" required placeholder="Your name"></div><div><label for="feedbackMessage">Feedback</label><input id="feedbackMessage" maxlength="1000" required placeholder="Share your suggestion"></div></div><button class="button primary" type="submit">Submit feedback →</button><p id="feedbackStatus" aria-live="polite"></p></form>
+</section>
+</main>
+
+<footer><a class="brand" href="#home"><span class="brand-mark">C</span> Cyber<span>Safe</span></a><p>Learn. Prevent. Protect. <span>© 2026 CyberSafe Awareness Project</span></p><a href="#home">Back to top ↑</a></footer>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body></html>
